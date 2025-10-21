@@ -1,0 +1,12 @@
+# Ignore Files directory
+/ID609S2025-mcdohr2/Files/
+
+# Ignores files_backup directory
+/ID609S2025-mcdohr2/File_Backups/
+
+# Ignores backup logs
+/ID609S2025-mcdohr2/backup_log.txt
+/ID609S2025-mcdohr2/tempBackup_log.txt
+
+# Ignores SMPT server emails
+/ID609S2025-mcdohr2/Tools/received-emails
